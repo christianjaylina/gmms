@@ -1,0 +1,244 @@
+.quiz-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.quiz-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.progress {
+  font-size: 1rem;
+  color: #666;
+  font-weight: 500;
+}
+
+.timer {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #4a90d9;
+  padding: 8px 15px;
+  background: #e8f4fc;
+  border-radius: 20px;
+}
+
+.timer-warning {
+  color: #e74c3c;
+  background: #fde8e8;
+  animation: pulse 0.5s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+.progress-bar {
+  height: 8px;
+  background: #e0e0e0;
+  border-radius: 4px;
+  margin-bottom: 25px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #4a90d9, #67b26f);
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.question-card {
+  background: white;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.question {
+  font-size: 1.4rem;
+  color: #333;
+  margin-bottom: 25px;
+  line-height: 1.4;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.option-btn {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px 20px;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  background: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: left;
+}
+
+.option-btn:hover:not(:disabled) {
+  border-color: #4a90d9;
+  background: #f8fafc;
+  transform: translateX(5px);
+}
+
+.option-letter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: #f0f0f0;
+  border-radius: 50%;
+  font-weight: bold;
+  color: #666;
+  flex-shrink: 0;
+}
+
+.option-btn.correct {
+  border-color: #27ae60;
+  background: #d4edda;
+}
+
+.option-btn.correct .option-letter {
+  background: #27ae60;
+  color: white;
+}
+
+.option-btn.wrong {
+  border-color: #e74c3c;
+  background: #f8d7da;
+}
+
+.option-btn.wrong .option-letter {
+  background: #e74c3c;
+  color: white;
+}
+
+.score-tracker {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 1.1rem;
+  color: #666;
+}
+
+/* Result Card */
+.result-card {
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.result-card h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.score-display {
+  margin: 30px 0;
+}
+
+.score-number {
+  font-size: 4rem;
+  font-weight: bold;
+  color: #4a90d9;
+}
+
+.score-total {
+  font-size: 2rem;
+  color: #999;
+}
+
+.score-message {
+  font-size: 1.3rem;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.restart-btn {
+  padding: 15px 40px;
+  font-size: 1.1rem;
+  background: linear-gradient(135deg, #4a90d9, #67b26f);
+  color: white;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.restart-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(74, 144, 217, 0.4);
+}
+
+/* Start Screen */
+.start-card {
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.start-card h2 {
+  font-size: 2.2rem;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.start-description {
+  font-size: 1.1rem;
+  color: #666;
+  margin-bottom: 25px;
+}
+
+.start-info {
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 30px;
+}
+
+.info-item {
+  padding: 8px 0;
+  color: #555;
+  font-size: 1rem;
+}
+
+.info-item:not(:last-child) {
+  border-bottom: 1px solid #e9ecef;
+}
+
+.start-btn {
+  padding: 16px 50px;
+  font-size: 1.2rem;
+  background: linear-gradient(135deg, #4a90d9, #67b26f);
+  color: white;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  font-weight: 600;
+}
+
+.start-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(74, 144, 217, 0.4);
+}
+
+.start-btn:active {
+  transform: translateY(-1px);
+}
